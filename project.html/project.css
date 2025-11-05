@@ -1,0 +1,416 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.2rem;
+  color: black;
+}
+
+.but1 {
+  background-color: rgba(255, 255, 255, 255);
+  color: black;
+  height: 25px;
+  width: 60px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-right: 25px;
+  border-radius: 3rem;
+  border-width: 1px;
+  border-color: bold;
+}
+
+.art-product {
+  display: flex;
+  justify-content: space-between;
+}
+
+.img-design {
+  width: 200px;
+  margin-right: 20px;
+  margin-top: 30px;
+}
+
+.p-hi {
+  text-align: right;
+  margin-top: 5rem;
+  width: 150px;
+  margin-left: 45px;
+  margin-bottom: 50px;
+  font-family: Arial;
+  font-size: small;
+}
+.productdesign {
+  font-family: "Times New Roman";
+  font-weight: 50;
+  font-size: 4.5rem;
+  width: 300px;
+  margin-top: 200px;
+}
+
+.article-b {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+.b1,
+.b2,
+.b3,
+.b4,
+.b5,
+.b6 {
+  width: 80px;
+  height: 30px;
+  border-radius: 25px;
+  border: none;
+}
+
+.aboutme {
+  width: 60px;
+  border-radius: 30px;
+  margin-top: 4rem;
+}
+.h-passion {
+  width: 260px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.img-passion {
+  width: 300px;
+  height: 200px;
+  border-radius: 1rem;
+}
+
+.container-about {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.container-left2 {
+  margin-top: 90px;
+}
+.div320280 {
+  margin-left: 30px;
+}
+.p-design {
+  margin-bottom: 20px;
+  margin-top: 40px;
+  font-size: 13px;
+}
+.p-320,
+.p-280 {
+  font-size: small;
+}
+
+.service-container {
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  gap: 30px;
+  margin-top: 6rem;
+}
+
+.button-service {
+  width: 70px;
+  border-radius: 30px;
+  font-weight: 500;
+  /* background-color: none; */
+}
+
+.h-service {
+  width: 200px;
+  font-family: "Times New Roman";
+  font-weight: 10px;
+}
+.p-service {
+  font-size: small;
+  width: 250px;
+}
+.button-signin {
+  background-color: black;
+  color: white;
+  width: 70px;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+.content-left {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 10px;
+  row-gap: 10px;
+}
+
+.div-social {
+  background-color: rgb(234, 233, 231);
+  width: 100%;
+  border-radius: 1rem;
+}
+.div-search {
+  background-color: rgb(234, 233, 231);
+  width: 100%;
+  border-radius: 1rem;
+}
+.div-content {
+  background-color: rgb(70, 65, 58);
+  width: ;
+  border-radius: 1rem;
+}
+.div-saas {
+  background-color: rgb(234, 233, 231);
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.pp {
+  margin-left: 140px;
+  font-weight: bold;
+  font-size: bold;
+}
+
+.div-experience {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 7rem;
+  gap: 5rem;
+}
+.context {
+  width: 100px;
+  text-align: center;
+  border-radius: 1rem;
+}
+.h-experience {
+  width: 300px;
+}
+.p-experience {
+  font-size: small;
+  width: 200px;
+  text-align: left;
+}
+
+.div-row1 {
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  gap: 15rem;
+  background-color: rgb(251, 249, 246);
+  cursor: pointer;
+}
+
+.p-row {
+  font-size: small;
+}
+b {
+  font-size: x-large;
+}
+
+.arti-portifilio {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+.div-portifolio {
+  width: 90px;
+  text-align: center;
+  border-radius: 1rem;
+  font-weight: bold;
+}
+.h-portifolio {
+  font-family: arial;
+  width: 200px;
+}
+.p-portifolio {
+  font-size: small;
+  margin-bottom: 0px;
+  margin-top: 60px;
+  margin-right: 40px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 10px;
+  row-gap: 5px;
+}
+
+.phone {
+  width: 200px;
+  height: 150px;
+  border-radius: 1rem;
+}
+
+.art-conclusion {
+  margin-top: 100px;
+  align-items: center;
+  font-size: small;
+}
+.div-pic {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+}
+
+.h5-pic {
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.p-pic {
+  justify-content: center;
+  display: flex;
+
+  margin-bottom: 40px;
+}
+
+.art-foot {
+  background-color: rgb(27, 24, 24);
+  color: aliceblue;
+}
+
+.div-foot {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 13rem;
+}
+.h-foot {
+  width: 150px;
+}
+.button-foot {
+  width: 120px;
+  height: 30px;
+  border-radius: 3rem;
+  text-align: center;
+  color: rgb(243, 243, 240);
+  background-color: rgb(78, 72, 72);
+  border: none;
+}
+
+.art-end {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.duwy {
+  width: 200px;
+  margin-left: 20px;
+  font-size: small;
+}
+.instagram {
+  width: 15px;
+  margin-bottom: 20px;
+  margin-right: 8px;
+  margin-left: 5px;
+}
+.twitter {
+  width: 15px;
+  margin-bottom: 20px;
+  margin-left: 15px;
+}
+
+.facebook {
+  width: 15px;
+  margin-bottom: 20px;
+  margin-right: 10px;
+  margin-left: 15px;
+}
+.bird {
+  width: 15px;
+  margin-bottom: 20px;
+  margin-left: 15px;
+}
+.h-address {
+  width: 150px;
+  flex: 1;
+  font-size: small;
+}
+.h-email {
+  width: 100px;
+  flex: 2;
+  font-size: small;
+}
+.h-phonenumber {
+  width: 100px;
+  margin-right: 30px;
+  font-size: small;
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    background-color: rgb(208, 236, 227);
+  }
+  .phone {
+    width: 230px;
+    height: 200px;
+  }
+  .grid-container {
+    row-gap: 20px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  body {
+    background-color: rgb(221, 236, 236);
+  }
+  .navbar {
+  gap: 3rem;
+  margin-left: 30px;
+  }
+  .tools{
+    gap: 50px;
+  }
+  .but1{
+   width: 300px;
+  }
+.art-product{
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.img-design{
+  width: 170%;
+  margin-left: 50px;
+}
+.productdesign{
+  margin-top: 30px;
+  font-size: 4rem;
+  width: 100px;
+  margin-left: 10rem;
+}
+.p-hi{
+  margin-left: 10rem;
+text-align: center;
+font-size: larger;
+ width: 100%;
+ margin-top: 5px;}
+ 
+ .article-b{
+  margin-left: 10px;
+  gap: 2.5rem;
+ }
+ .container-about{
+  gap: 5rem;
+  margin-left: 10px;
+ }
+
+.p-design, .p-320, .p-280{
+  font-size: medium;
+  width: 200px;
+}
+
+}
